@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matriz de Consistencia - CEBE San Bartolo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        
+        .container {
+            max-width: 1600px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 24px;
+            text-transform: uppercase;
+        }
+        
+        .subtitle {
+            text-align: center;
+            color: #7f8c8d;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+        
+        /* Tabla superior - Matriz principal */
+        .matriz-principal {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+            font-size: 11px;
+        }
+        
+        .matriz-principal th {
+            background-color: #34495e;
+            color: white;
+            padding: 12px 8px;
+            text-align: center;
+            font-weight: bold;
+            border: 2px solid #2c3e50;
+            font-size: 12px;
+        }
+        
+        .matriz-principal td {
+            border: 1px solid #bdc3c7;
+            padding: 10px;
+            vertical-align: top;
+            line-height: 1.5;
+        }
+        
+        .problema-col {
+            background-color: #ecf0f1;
+            font-weight: bold;
+            width: 18%;
+        }
+        
+        .objetivo-col {
+            background-color: #e8f5e9;
+            font-weight: bold;
+            width: 18%;
+        }
+        
+        .categoria-col {
+            background-color: #fff3e0;
+            width: 12%;
+        }
+        
+        .subcategoria-col {
+            background-color: #f3e5f5;
+            width: 12%;
+        }
+        
+        .indicadores-col {
+            background-color: #e3f2fd;
+            width: 15%;
+        }
+        
+        .preguntas-col {
+            background-color: #fce4ec;
+            width: 25%;
+        }
+        
+        .fila-general {
+            background-color: #d5e8f7;
+        }
+        
+        .fila-especifico {
+            background-color: #fff9e6;
+        }
+        
+        .categoria-title {
+            font-weight: bold;
+            color: #e67e22;
+            margin-bottom: 5px;
+        }
+        
+        .subcategoria-title {
+            font-weight: bold;
+            color: #8e44ad;
+            margin-bottom: 3px;
+        }
+        
+        ul {
+            margin-left: 15px;
+            margin-top: 5px;
+        }
+        
+        ul li {
+            margin-bottom: 3px;
+        }
+        
+        /* Tabla inferior - Metodología */
+        .metodologia-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 11px;
+            margin-bottom: 20px;
+        }
+        
+        .metodologia-table th {
+            background-color: #e67e22;
+            color: white;
+            padding: 12px 8px;
+            text-align: center;
+            font-weight: bold;
+            border: 2px solid #d35400;
+            font-size: 12px;
+        }
+        
+        .metodologia-table td {
+            border: 1px solid #bdc3c7;
+            padding: 15px;
+            vertical-align: top;
+            line-height: 1.6;
+        }
+        
+        .metodologia-table strong {
+            color: #2c3e50;
+        }
+        
+        .explicacion-box {
+            background-color: #ffe0b2;
+            border: 2px solid #f57c00;
+            border-radius: 8px;
+            padding: 15px;
+            margin-top: 20px;
+            font-size: 11px;
+            line-height: 1.6;
+        }
+        
+        .explicacion-box h3 {
+            color: #e65100;
+            margin-bottom: 10px;
+            font-size: 13px;
+        }
+        
+        .nota {
+            background-color: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 10px;
+            margin-top: 10px;
+            font-size: 10px;
+        }
+        
+        @media print {
+            body {
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Matriz de Consistencia</h1>
+        <div class="subtitle">"Arquitectura sensorial como estrategia de diseño para un Centro de Educación Básica Especial (CEBE) para estudiantes con discapacidad intelectual y del desarrollo en el distrito de San Bartolo, 2026."</div>
+        
+        <!-- TABLA PRINCIPAL -->
+        <table class="matriz-principal">
+            <thead>
+                <tr>
+                    <th>PROBLEMA</th>
+                    <th>OBJETIVO</th>
+                    <th>CATEGORÍAS</th>
+                    <th>SUBCATEGORÍAS</th>
+                    <th>INDICADORES</th>
+                    <th>PREGUNTAS DE ENCUESTA<br>(Ítems del Cuestionario)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- FILA GENERAL -->
+                <tr class="fila-general">
+                    <td class="problema-col" rowspan="3">
+                        <strong>PROBLEMA GENERAL:</strong><br><br>
+                        ¿De qué manera la arquitectura sensorial como estrategia de diseño puede mejorar las condiciones espaciales del nuevo Centro de Educación Básica Especial (CEBE) para estudiantes con TEA y discapacidad intelectual en San Bartolo?
+                    </td>
+                    <td class="objetivo-col" rowspan="3">
+                        <strong>OBJETIVO GENERAL:</strong><br><br>
+                        Proponer el diseño arquitectónico de un nuevo Centro de Educación Básica Especial (CEBE) en San Bartolo, aplicando la arquitectura sensorial como estrategia de diseño para estudiantes con discapacidad intelectual y del desarrollo (TEA).
+                    </td>
+                    <td class="categoria-col" rowspan="3">
+                        <div class="categoria-title">Dependiente:</div>
+                        <strong>Arquitectura Sensorial</strong>
+                    </td>
+                    <td class="subcategoria-col">
+                        <div class="subcategoria-title">D.1: Estimulación Sensorial Visual</div>
+                    </td>
+                    <td class="indicadores-col">
+                        <ul>
+                            <li>Niveles de iluminancia (Lux)</li>
+                            <li>Temperatura Cromática (Kelvin)</li>
+                            <li>Percepción visual del espacio</li>
+                            <li>Claridad visual</li>
+                        </ul>
+                    </td>
+                    <td class="preguntas-col">
+                        <strong>1.</strong> ¿La iluminación favorece el uso adecuado de espacios educativos?<br>
+                        <strong>2.</strong> ¿El uso del color facilita la identificación y orientación?<br>
+                        <strong>3.</strong> ¿Los espacios se perciben visualmente claros?
+                    </td>
+                </tr>
+                <tr class="fila-general">
+                    <td class="subcategoria-col">
+                        <div class="subcategoria-title">D.2: Estimulación Sensorial Auditiva</div>
+                    </td>
+                    <td class="indicadores-col">
+                        <ul>
+                            <li>Aislamiento acústico</li>
+                            <li>Control de ruido (dB)</li>
+                            <li>Confort acústico</li>
+                            <li>Reverberación</li>
+                        </ul>
+                    </td>
+                    <td class="preguntas-col">
+                        <strong>4.</strong> ¿El ruido entre ambientes se mantiene controlado?<br>
+                        <strong>5.</strong> ¿Las condiciones acústicas favorecen las actividades educativas?<br>
+                        <strong>6.</strong> ¿El diseño evita eco y reverberación?
+                    </td>
+                </tr>
+                <tr class="fila-general">
+                    <td class="subcategoria-col">
+                        <div class="subcategoria-title">D.3: Estimulación Sensorial Táctil y Ambiental</div>
+                    </td>
+                    <td class="indicadores-col">
+                        <ul>
+                            <li>Textura Superficial</li>
+                            <li>Confort térmico</li>
+                            <li>Elementos naturales</li>
+                            <li>Control Sensorial</li>
+                        </ul>
+                    </td>
+                    <td class="preguntas-col">
+                        <strong>7.</strong> ¿Los materiales resultan adecuados al contacto cotidiano?<br>
+                        <strong>8.</strong> ¿La temperatura interior resulta confortable?<br>
+                        <strong>9.</strong> ¿La incorporación de naturaleza mejora la experiencia?<br>
+                        <strong>10.</strong> ¿El diseño evita la sobreestimulación sensorial?
+                    </td>
+                </tr>
+                
+                <!-- FILA ESPECÍFICO 1 -->
+                <tr class="fila-especifico">
+                    <td class="problema-col">
+                        <strong>PROBLEMA ESPECÍFICO 1:</strong><br><br>
+                        ¿En qué medida las necesidades sensoriales y comportamentales de los estudiantes con TEA y discapacidad intelectual influyen en el diseño espacial del CEBE?
+                    </td>
+                    <td class="objetivo-col">
+                        <strong>OBJETIVO ESPECÍFICO 1:</strong><br><br>
+                        Identificar las necesidades sensoriales y comportamentales específicas de estudiantes con TEA y discapacidad intelectual que deben considerarse en el diseño espacial del CEBE.
+                    </td>
+                    <td class="categoria-col" rowspan="3">
+                        <div class="categoria-title">Independiente:</div>
+                        <strong>Diseño del Centro de Educación Básica Especial (CEBE)</strong>
+                    </td>
+                    <td class="subcategoria-col">
+                        <div class="subcategoria-title">D.4: Organización y Funcionalidad Espacial</div>
+                    </td>
+                    <td class="indicadores-col">
+                        <ul>
+                            <li>Funcionalidad espacial</li>
+                            <li>Zonificación</li>
+                            <li>Flexibilidad espacial</li>
+                            <li>Escala espacial</li>
+                        </ul>
+                    </td>
+                    <td class="preguntas-col">
+                        <strong>11.</strong> ¿Los espacios responden a las actividades propias del CEBE?<br>
+                        <strong>12.</strong> ¿La zonificación permite un funcionamiento óptimo?<br>
+                        <strong>13.</strong> ¿Los espacios se adaptan a diferentes necesidades educativas?<br>
+                        <strong>14.</strong> ¿La escala de los espacios es adecuada para los usuarios?
+                    </td>
+                </tr>
+                
+                <!-- FILA ESPECÍFICO 2 -->
+                <tr class="fila-especifico">
+                    <td class="problema-col">
+                        <strong>PROBLEMA ESPECÍFICO 2:</strong><br><br>
+                        ¿De qué manera la organización y funcionalidad espacial del CEBE puede responder a las actividades educativas y terapéuticas de los estudiantes?
+                    </td>
+                    <td class="objetivo-col">
+                        <strong>OBJETIVO ESPECÍFICO 2:</strong><br><br>
+                        Determinar la organización y funcionalidad espacial óptima que facilite las actividades educativas, terapéuticas y de vida diaria de los estudiantes.
+                    </td>
+                    <td class="subcategoria-col">
+                        <div class="subcategoria-title">D.5: Circulación y Legibilidad Espacial</div>
+                    </td>
+                    <td class="indicadores-col">
+                        <ul>
+                            <li>Circulación</li>
+                            <li>Orientación espacial</li>
+                            <li>Transición espacial</li>
+                            <li>Accesibilidad</li>
+                        </ul>
+                    </td>
+                    <td class="preguntas-col">
+                        <strong>15.</strong> ¿Los recorridos permiten un desplazamiento seguro?<br>
+                        <strong>16.</strong> ¿El diseño facilita la orientación dentro del CEBE?<br>
+                        <strong>17.</strong> ¿Los espacios de transición ayudan a la adaptación?<br>
+                        <strong>18.</strong> ¿El CEBE cuenta con señalización que facilita autonomía?
+                    </td>
+                </tr>
+                
+                <!-- FILA ESPECÍFICO 3 -->
+                <tr class="fila-especifico">
+                    <td class="problema-col">
+                        <strong>PROBLEMA ESPECÍFICO 3:</strong><br><br>
+                        ¿Cómo influyen las experiencias previas en CEBEs o instituciones educativas en la identificación de aciertos y errores de diseño espacial?
+                    </td>
+                    <td class="objetivo-col">
+                        <strong>OBJETIVO ESPECÍFICO 3:</strong><br><br>
+                        Analizar las experiencias previas de estudiantes en CEBEs o instituciones educativas para identificar factores espaciales que facilitaron u obstaculizaron su desarrollo.
+                    </td>
+                    <td class="subcategoria-col">
+                        <div class="subcategoria-title">D.6: Confort y Adaptación al Usuario</div>
+                    </td>
+                    <td class="indicadores-col">
+                        <ul>
+                            <li>Seguridad espacial</li>
+                            <li>Experiencias cotidianas</li>
+                            <li>Espacios de regulación</li>
+                            <li>Experiencia previa en CEBE</li>
+                        </ul>
+                    </td>
+                    <td class="preguntas-col">
+                        <strong>19.</strong> ¿El diseño transmite sensación de seguridad?<br>
+                        <strong>20.</strong> ¿Los espacios facilitan las rutinas diarias?<br>
+                        <strong>21.</strong> ¿Existen espacios de calma para autorregulación?<br>
+                        <strong>22.</strong> ¿Qué aspectos del CEBE anterior funcionaron bien o causaron problemas?
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <!-- TABLA METODOLOGÍA -->
+        <table class="metodologia-table">
+            <thead>
+                <tr>
+                    <th style="width: 20%;">ENFOQUE CUALITATIVO</th>
+                    <th style="width: 25%;">A QUIÉN VOY A ENTREVISTAR</th>
+                    <th style="width: 30%;">TÉCNICAS E INSTRUMENTOS DE RECOLECCIÓN</th>
+                    <th style="width: 25%;">ANÁLISIS DE DATOS</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>
+                        <strong>Tipo de investigación:</strong><br>
+                        Aplicada<br><br>
+                        
+                        <strong>Nivel:</strong><br>
+                        Descriptivo-explicativo<br><br>
+                        
+                        <strong>Diseño:</strong><br>
+                        No experimental, transversal<br><br>
+                        
+                        <strong>Método:</strong><br>
+                        Estudio de caso cualitativo
+                    </td>
+                    <td>
+                        <strong>Escoger la Unidad de análisis:</strong><br><br>
+                        
+                        <strong>Padres, docentes o psicólogos</strong><br><br>
+                        
+                        En este caso:<br>
+                        • <strong>Padres de familia</strong> (10-15)<br>
+                        • <strong>Docentes de CEBE</strong> (8-10)<br>
+                        • <strong>Psicólogos/terapeutas</strong> (5-8)<br><br>
+                        
+                        <strong>Criterios de selección:</strong><br>
+                        - Experiencia directa con estudiantes TEA/DI<br>
+                        - Conocimiento del funcionamiento de CEBEs<br>
+                        - Disponibilidad para entrevista (45-60 min)
+                    </td>
+                    <td>
+                        <strong>Técnica:</strong><br>
+                        Entrevista semiestructurada<br><br>
+                        
+                        <strong>Instrumento:</strong><br>
+                        Cuestionario diferenciado con 52 preguntas<br><br>
+                        
+                        <strong>Estructura:</strong><br>
+                        • Datos básicos y experiencia previa (6-10)<br>
+                        • Regulación sensorial (7)<br>
+                        • Configuración espacial (6)<br>
+                        • Orientación y autonomía (4)<br>
+                        • Interacción social (5)<br>
+                        • Priorización (3)<br>
+                        • Experiencias día a día (40)<br><br>
+                        
+                        <strong>Formato:</strong><br>
+                        Opción múltiple (checkboxes) + respuestas abiertas
+                    </td>
+                    <td>
+                        <strong>Método:</strong><br>
+                        Análisis de contenido temático<br><br>
+                        
+                        <strong>Proceso:</strong><br>
+                        1. Transcripción de entrevistas<br>
+                        2. Codificación por categorías<br>
+                        3. Identificación de patrones<br>
+                        4. Triangulación de fuentes<br>
+                        5. Síntesis de hallazgos<br>
+                        6. Traducción a criterios de diseño<br><br>
+                        
+                        <strong>Productos:</strong><br>
+                        • Caracterización del usuario<br>
+                        • Programa arquitectónico<br>
+                        • Lineamientos de diseño sensorial
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <!-- RECUADRO EXPLICATIVO -->
+        <div class="explicacion-box">
+            <h3>FORMULACIÓN DE PREGUNTAS</h3>
+            <p>
+                Las preguntas están dirigidas a la unidad de análisis seleccionada, considerando los indicadores y las subcategorías que permitirán demostrar cada objetivo específico.
+            </p>
+            <p style="margin-top: 10px;">
+                Para la escala de Likert, considerar 5 alternativas de respuestas: <strong>Totalmente en desacuerdo (TEDA)</strong>, <strong>En desacuerdo (EDA)</strong>, <strong>Neutro (N)</strong>, <strong>De acuerdo (DA)</strong>, y <strong>Totalmente de acuerdo (TDA)</strong>.
+            </p>
+            <p style="margin-top: 10px;">
+                En el ejemplo: de las 22 preguntas principales, pueden ser 5, 6 o 7 preguntas según sea el caso para cada objetivo específico. Con estos resultados se podrá demostrar el logro de los objetivos específicos y con ello el objetivo general.
+            </p>
+            <div class="nota">
+                <strong>Nota:</strong> En este caso, el cuestionario utiliza principalmente preguntas de opción múltiple (checkboxes) adaptadas al contexto de entrevistas cualitativas, donde las 52 preguntas pueden expandirse según las respuestas de cada entrevistado. Los resultados se analizarán mediante frecuencias de respuestas y análisis temático del contenido abierto.
+            </div>
+        </div>
+    </div>
+</body>
+</html>
